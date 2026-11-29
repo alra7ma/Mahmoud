@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">راصد الأرقام</string>
+    <string name="app_subtitle">مراقب عداد أرقام فودافون RED</string>
+
+    <string name="nav_dashboard">لوحة الرصد</string>
+    <string name="nav_live_page">الصفحة المباشرة</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="status_monitoring_active">المراقبة المباشرة نشطة</string>
+    <string name="status_monitoring_paused">المراقبة متوقفة</string>
+    <string name="status_checking_now">جاري فحص العداد من الصفحة…</string>
+    <string name="action_start_monitoring">بدء المراقبة التلقائية</string>
+    <string name="action_stop_monitoring">إيقاف المراقبة</string>
+    <string name="action_check_now">فحص فوري الآن</string>
+
+    <string name="channel_status_name">حالة المراقبة المستمرة</string>
+    <string name="channel_status_desc">إشعار دائم يوضح آخر قراءة للعداد أثناء المراقبة في الخلفية</string>
+    <string name="channel_alerts_name">تنبيهات تغيّر العداد</string>
+    <string name="channel_alerts_desc">تنبيه فوري عند زيادة أو نقصان العدد الإجمالي للأرقام المعروضة</string>
+
+    <string name="cd_app_logo">شعار راصد الأرقام</string>
+    <string name="cd_refresh_now">فحص العداد الآن</string>
+    <string name="cd_trend_up">ارتفاع العداد</string>
+    <string name="cd_trend_down">انخفاض العداد</string>
+    <string name="cd_trend_steady">ثبات العداد</string>
+    <string name="cd_pin_counter">تحديد عنصر العداد يدوياً</string>
+</resources>

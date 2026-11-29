@@ -1,0 +1,6 @@
+{
+  "name": "راصد الأرقام",
+  "description": "تطبيق أندرويد لمراقبة العداد الإجمالي لأرقام فودافون RED المعروضة أسفل الصفحة ومتابعة زيادتها ونقصانها مع تنبيهات فورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
